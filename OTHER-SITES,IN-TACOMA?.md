@@ -1,0 +1,1 @@
+###, ###, ### ### ### ### ### ### ### ### ### ### ### ### ### ### ### ### ### ### ### ### ### THERE ARE OTHER ATTRACTIONS BESIDES THE MAIN ONE MT. RUSHMORE?
